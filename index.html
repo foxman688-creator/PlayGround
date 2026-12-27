@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='5' fill='%23d7ff43'/%3E%3Cpath d='M11 8h18l-2 8h-9l-1 5h9l-2 10H8z' fill='%23090d14'/%3E%3C/svg%3E">
+  <title>FLIP//FURY — Magnetic Mayhem</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Flip Fury home"><span class="brand-mark">F<span>↕</span></span><span>FLIP<span class="brand-slash">//</span>FURY</span></a>
+      <div class="top-meta"><span class="live-dot"></span> ARCADE MODE <i></i> SECTOR 07</div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound"><span class="sound-icon">♫</span><span>SOUND <b id="soundState">ON</b></span></button>
+    </header>
+
+    <section class="intro-row">
+      <div>
+        <div class="eyebrow"><span>01</span> MAGNETIC MAYHEM</div>
+        <h1>DEFY THE<br><em>GROUND.</em></h1>
+      </div>
+      <div class="intro-copy"><p>One road. Two sides. Zero rules.</p><p class="muted">Flip onto the ceiling, blast through the convoy, and see how far you can ride.</p></div>
+      <div class="best-score"><span>PERSONAL BEST</span><strong id="bestScore">000000</strong><small>METERS</small></div>
+    </section>
+
+    <section class="game-frame" aria-label="Flip Fury game">
+      <div class="game-topline"><span><b class="live-dot"></b> LIVE FEED <span class="divider">/</span> MAG-RAIL 07</span><span class="topline-right"><span class="signal">▰▰▰▱</span> LINK STABLE</span></div>
+      <canvas id="game" width="1200" height="660" aria-label="Driving game. Use arrow keys or WASD to dodge, space to flip, and X to fire."></canvas>
+      <div class="game-footer"><span><i class="keycap">A</i><i class="keycap">D</i> STEER <span class="footer-sep">·</span> <i class="keycap wide">SPACE</i> FLIP GRAVITY <span class="footer-sep">·</span> <i class="keycap">X</i> FIRE</span><span class="version">BUILD 07.24 <b>●</b></span></div>
+    </section>
+
+    <section class="bottom-row">
+      <div class="tip-card"><span class="tip-icon">↕</span><div><b>THE ROAD IS A MAGNET</b><p>Tap <kbd>SPACE</kbd> to snap between the road's top and bottom. Obstacles don't care which way is up.</p></div></div>
+      <div class="weapon-card"><div class="weapon-icon">✦</div><div><span>SUPER WEAPON</span><b><span id="weaponName" class="weapon-name">PLASMA BURST</span> <small id="ammoLabel">× 3</small></b></div><button id="cycleWeapon" class="weapon-cycle" aria-label="Change super weapon">↻</button><div class="weapon-meter"><i id="ammoMeter"></i></div></div>
+      <div class="touch-controls" aria-label="Touch game controls"><button id="leftBtn" aria-label="Steer left">◀</button><button id="flipBtn" aria-label="Flip gravity">↕</button><button id="fireBtn" aria-label="Fire weapon">✦</button><button id="rightBtn" aria-label="Steer right">▶</button></div>
+    </section>
+    <footer class="page-foot"><span>BUILT FOR THE BOLD <b>✳</b></span><span>NO BRAKES. NO CEILING. NO MERCY.</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
